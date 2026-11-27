@@ -81,12 +81,6 @@ hr { border: none; border-top: 1px solid #e5e5e5; margin: 1.5rem 0; }
 nav { margin-bottom: 1rem; font-size: 0.9rem; }
 nav a { color: #555; }
 
-.post-meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
-
-.blog-list { list-style: none; margin-left: 0; }
-.blog-list li { margin: 0.6rem 0; }
-.blog-list .post-date { color: #888; font-size: 0.85rem; }
-
 .footer-nav { margin-top: 0.5rem; font-size: 0.9rem; }
 
 footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e5e5e5; font-size: 0.9rem; }
